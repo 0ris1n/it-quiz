@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Knowledge Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="quiz-container">
+    <p class="subtitle">IT KNOWLEDGE QUIZ</p>
+    <h1>IT知識クイズ</h1>
+    <p class="description">
+      ネットワークや情報セキュリティの知識を試そう！
+    </p>
+
+    <section id="quiz-area">
+      <p id="progress"></p>
+      <h2 id="question"></h2>
+      <div id="answers"></div>
+      <p id="feedback" aria-live="polite"></p>
+      <button id="next-btn" hidden>次の問題へ</button>
+    </section>
+
+    <section id="result-area" hidden>
+      <h2>結果発表！</h2>
+      <p id="score"></p>
+      <button id="restart-btn">もう一度挑戦する</button>
+    </section>
+  </main>
+</body>
+</html>
